@@ -2,7 +2,7 @@
 
 # ABDELRAHMAN ELSHEREF
 
-### Full-Stack & Mobile Software Engineer | Final-Year Computer Science Student
+### Software Engineer | Final-Year Computer Science Student
 
 Dedicated to building high-performance, resilient distributed systems and cross-platform applications. Focused on domain-driven design, maintainable architecture, and automated delivery pipelines.
 
